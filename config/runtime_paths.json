@@ -1,0 +1,22 @@
+{
+  "paths": {
+    "voice_python": "../_stage03_remediation/python_env/Scripts/python.exe",
+    "vision_python": "../_stage03d/python_env/Scripts/python.exe",
+    "crypto_python": "../_stage03d/python_env/Scripts/python.exe",
+    "silero_vad_onnx": "../_stage03e/models/silero_vad.onnx",
+    "wespeaker_onnx": "../_stage03e/models/voxceleb_resnet34_LM.onnx",
+    "fw_download_root": "../_stage03_remediation/models",
+    "vosk_hi_dir": "../_stage03_remediation/models/vosk-model-small-hi-0.22",
+    "whisper_cli": "../_stage03b/bin/whisper_cpp/Release/whisper-cli.exe",
+    "whisper_tiny_bin": "../_stage03b/models/ggml-tiny.bin",
+    "piper_exe": "../_stage03b/bin/piper/piper/piper.exe",
+    "piper_en_model": "../_stage03b/voice/en_US-lessac-medium.onnx",
+    "yunet_onnx": "../_stage03d/models/face_detection_yunet_2023mar.onnx",
+    "sface_onnx": "../_stage03d/models/face_recognition_sface_2021dec.onnx",
+    "mediapipe_face_landmarker": "../_stage03d/models/face_landmarker.task"
+  },
+  "directories": [
+    "fw_download_root",
+    "vosk_hi_dir"
+  ]
+}
